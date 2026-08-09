@@ -1,0 +1,14 @@
+/home/farzam/Desktop/class-haman/productModel/bin/Debug/net10.0/ProductModel
+/home/farzam/Desktop/class-haman/productModel/bin/Debug/net10.0/ProductModel.deps.json
+/home/farzam/Desktop/class-haman/productModel/bin/Debug/net10.0/ProductModel.runtimeconfig.json
+/home/farzam/Desktop/class-haman/productModel/bin/Debug/net10.0/ProductModel.dll
+/home/farzam/Desktop/class-haman/productModel/bin/Debug/net10.0/ProductModel.pdb
+/home/farzam/Desktop/class-haman/productModel/obj/Debug/net10.0/ProductModel.GeneratedMSBuildEditorConfig.editorconfig
+/home/farzam/Desktop/class-haman/productModel/obj/Debug/net10.0/ProductModel.AssemblyInfoInputs.cache
+/home/farzam/Desktop/class-haman/productModel/obj/Debug/net10.0/ProductModel.AssemblyInfo.cs
+/home/farzam/Desktop/class-haman/productModel/obj/Debug/net10.0/ProductModel.csproj.CoreCompileInputs.cache
+/home/farzam/Desktop/class-haman/productModel/obj/Debug/net10.0/ProductModel.dll
+/home/farzam/Desktop/class-haman/productModel/obj/Debug/net10.0/refint/ProductModel.dll
+/home/farzam/Desktop/class-haman/productModel/obj/Debug/net10.0/ProductModel.pdb
+/home/farzam/Desktop/class-haman/productModel/obj/Debug/net10.0/ProductModel.genruntimeconfig.cache
+/home/farzam/Desktop/class-haman/productModel/obj/Debug/net10.0/ref/ProductModel.dll
