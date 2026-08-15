@@ -10,7 +10,7 @@
         "projectUniqueName": "/home/farzam/Desktop/class-haman/productModel/ProductModel.csproj",
         "projectName": "ProductModel",
         "projectPath": "/home/farzam/Desktop/class-haman/productModel/ProductModel.csproj",
-        "packagesPath": "/tmp/cursor-sandbox-cache/ce6971771c507426dfacde81941c2190/nuget",
+        "packagesPath": "/home/farzam/.nuget/packages/",
         "outputPath": "/home/farzam/Desktop/class-haman/productModel/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
